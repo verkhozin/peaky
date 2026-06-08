@@ -1,0 +1,19 @@
+.DS_Store
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode — keep the shared project, drop per-user state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+DerivedData/
+
+# Editor / tooling workspace state
+.cate/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
